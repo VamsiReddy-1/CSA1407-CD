@@ -1,0 +1,14 @@
+%{
+%}
+%%
+
+[0-9]+.[0-9]+ {printf("\ndigits only\n");}
+
+.+ {printf("\nnot digits\n");}
+%%
+int yywrap(void) {}
+int main()
+{
+   printf("\nenter	 number :");
+   yylex();
+}	
